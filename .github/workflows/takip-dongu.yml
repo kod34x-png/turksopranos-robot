@@ -1,14 +1,22 @@
 name: Takip Dongu
-# 22 Kasım 2026 (K1): GitHub zamanlayıcısı saatlik takip ölçümlerinin çoğunu atlıyordu (7 günde 56 ölçümden 11'i).
-# Bu iş, Reel yayınlandıktan sonra tek bir koşuda 6 saat açık kalır ve 30 dakikada bir takipçi sayısını ölçer.
-# Depo herkese açık: Actions dakikası ücretsiz. Yalnız okuma yapar.
+# 22 Kasım 2026 (K13): GitHub zamanlayıcısı saatlik takip ölçümlerinin çoğunu atlıyordu (7 günde 56 ölçümden 11'i).
+# 29 Kasım 2026 (K26): #32 asıl sıçramasını 6. saatten sonra yaptı; ölçüm ~24 saate uzadı.
+#   Tur 1: Reel'den sonra 12 ölçüm, 30 dk arayla (~6 saat).
+#   Tur 2–4: her biri 6 ölçüm, 60 dk arayla (~5 saat). Her tur bitince bir sonrakini kendisi başlatır.
+# Depo herkese açık: Actions dakikası ücretsiz. Instagram'da yalnız okuma yapar.
 on:
   workflow_run:
     workflows: ["Gunluk Yayin"]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      tur:
+        description: "Tur (1 = yayından hemen sonra, 2-4 = devam)"
+        required: false
+        default: "1"
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: takip-dongu
   cancel-in-progress: false
@@ -20,6 +28,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Bugün Reel atıldı mı, döngü zaten çalıştı mı?
         id: kontrol
+        env:
+          TUR: ${{ github.event.inputs.tur || '1' }}
         run: |
           python3 - <<'PY'
           import json, os, datetime
@@ -28,23 +38,35 @@ jobs:
           atildi = any(k.get("tarih") == bugun and k.get("reel_id") for k in y if isinstance(k, dict))
           son = open("durum/takip_dongu.txt").read().strip() if os.path.exists("durum/takip_dongu.txt") else ""
           elle = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+          tur = int(os.environ.get("TUR") or 1)
           calis = elle or (atildi and son != bugun)
-          print("bugün", bugun, "reel atıldı:", atildi, "son döngü:", son, "->", calis)
-          open(os.environ["GITHUB_OUTPUT"], "a").write(f"calis={'evet' if calis else 'hayir'}\nbugun={bugun}\n")
+          print("bugün", bugun, "reel atıldı:", atildi, "son döngü:", son, "tur:", tur, "->", calis)
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"calis={'evet' if calis else 'hayir'}\nbugun={bugun}\ntur={tur}\n")
           PY
-      - name: Döngü (12 ölçüm, 30 dk arayla)
+      - name: Döngü
         if: steps.kontrol.outputs.calis == 'evet'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TUR: ${{ steps.kontrol.outputs.tur }}
         run: |
           git config user.name "turksopranos-robot"
           git config user.email "robot@users.noreply.github.com"
-          echo "${{ steps.kontrol.outputs.bugun }}" > durum/takip_dongu.txt
-          git add durum/takip_dongu.txt && git commit -qm "Takip dongusu basladi" && git pull -q --rebase && git push -q || true
-          for n in $(seq 1 12); do
+          if [ "$TUR" = "1" ]; then
+            N=12; ARA=1740
+            echo "${{ steps.kontrol.outputs.bugun }}" > durum/takip_dongu.txt
+            git add durum/takip_dongu.txt && git commit -qm "Takip dongusu basladi" && git pull -q --rebase && git push -q || true
+          else
+            N=6; ARA=3540
+          fi
+          for n in $(seq 1 $N); do
             for i in 1 2 3; do git pull -q --rebase && break; sleep 5; done
             python3 robot/takip.py || true
             git add durum/takip_saatlik.json && git commit -qm "Takip olcumu" || true
             for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 7; done
-            if [ $n -lt 12 ]; then sleep 1740; fi
+            if [ $n -lt $N ]; then sleep $ARA; fi
           done
+      - name: Sonraki turu başlat (4. tura kadar)
+        if: steps.kontrol.outputs.calis == 'evet' && steps.kontrol.outputs.tur < 4
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run takip-dongu.yml --repo "$GITHUB_REPOSITORY" --ref main -f tur=$(( ${{ steps.kontrol.outputs.tur }} + 1 ))

@@ -21,6 +21,12 @@ try:
             try:
                 d = get(f"{m['id']}/insights", metric="reach,views").get("data", [])
                 k.update({x["name"]: x["values"][0]["value"] for x in d})
+                for mt in ("likes,saved,shares,ig_reels_avg_watch_time", "follows", "profile_visits"):     # 29 Kasım: Reel'e özel takip/profil ziyareti (API vermezse atlanır)
+                    try:
+                        d2 = get(f"{m['id']}/insights", metric=mt).get("data", [])
+                        k.update({x["name"]: x["values"][0]["value"] for x in d2})
+                    except Exception:
+                        pass
             except Exception as e:
                 k["insights_hata"] = str(e)[:80]
             break
