@@ -47,3 +47,4 @@
 | K25 | 29 Kas | Takip dönüşümü: biyografide tek cümlelik vaat; #6, #22, #32 sabitlenir (#1 çıkar); "Sokak Dersi #N" rozeti ilk kareden itibaren köşede; tek takip çağrısı korunur | Toplantı (biyografi ve sabitleme Özgür'ün elle işi; rozet onaydan sonra) | 31 Ara dönüşüm ≥%0,5 | ⏳ |
 | K26 | 29 Kas | Takip ölçer 24 saate uzar (6 saat 30 dk arayla, sonra saatte bir) | Toplantı (onaydan sonra) | Reel başına 24 saatlik takip eğrisi | ⏳ |
 | K27 | 29 Kas | Yayın saati Reel 20:30 / hikâye 22:30 olarak kalır; Türkiye'ye özel veri yok | Toplantı | — | ✅ |
+| K28 | 29 Kas | Bu hafta Ahmet sesi (gün aşırı Özgür klonu yok). 29 Kas'ta yayın yok, #32'nin önü kesilmesin; #33–#36 birer gün kaydı, taslak #37–#43 4–10 Ara | Özgür, sohbet | #32'nin 48. saat rakamı | ✅ |
