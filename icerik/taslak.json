@@ -7,23 +7,23 @@
   "asmr": false,
   "reel": [
    [
-    "Elli yaşında\nehliyet kursuna\nyazıldım.",
-    "Elli",
+    "Kırk yaşında\nbaşlamak\nayıp değil.",
+    "ayıp",
     2.4
    ],
    [
-    "Sınıfta herkes\nyirmilikti.",
+    "Ben elli yaşında\nehliyet aldım.",
+    "ehliyet",
+    2.4
+   ],
+   [
+    "Kursta\nherkes\nyirmilikti.",
     "yirmilikti.",
     2.4
    ],
    [
-    "Bana güldüler.",
+    "Bana\ngüldüler.",
     "güldüler.",
-    2.4
-   ],
-   [
-    "Hepsinden önce\nben geçtim.",
-    "geçtim.",
     2.4
    ],
    [
@@ -45,13 +45,18 @@
   "asmr": false,
   "reel": [
    [
-    "Sel vardı,\nüç saat\nyürüdüm.",
-    "yürüdüm.",
+    "Söz verdiysen\nyağmur da yağsa\ngit.",
+    "git.",
     2.4
    ],
    [
-    "Yollar kapalıydı,\nsözüm açıktı.",
-    "sözüm",
+    "Bir gün sel vardı,\nyollar kapalıydı.",
+    "sel",
+    2.4
+   ],
+   [
+    "Üç saat\nyürüdüm.",
+    "yürüdüm.",
     2.4
    ],
    [
@@ -62,11 +67,6 @@
    [
     "Yirmi yıldır\nbana sırtını\ndayıyor.",
     "sırtını",
-    2.4
-   ],
-   [
-    "Söz verdiysen\nyağmurda da git.",
-    "git.",
     2.4
    ]
   ],
@@ -83,8 +83,13 @@
   "asmr": false,
   "reel": [
    [
-    "Annemi hep\nyarın ararım\ndiye erteledim.",
-    "erteledim.",
+    "Anneni\nen son ne zaman\naradın?",
+    "aradın?",
+    2.4
+   ],
+   [
+    "Ben annemi\nhep yarın\nararım derdim.",
+    "yarın",
     2.4
    ],
    [
@@ -98,12 +103,7 @@
     2.4
    ],
    [
-    "Numarası hâlâ\ntelefonumda.",
-    "hâlâ",
-    2.4
-   ],
-   [
-    "Bugün ara.\nYarın söz vermez.",
+    "Bugün ara.\nYarın\nsöz vermez.",
     "Bugün",
     2.4
    ]
@@ -121,7 +121,12 @@
   "asmr": false,
   "reel": [
    [
-    "Bir lafa kızıp\nişi bıraktım.",
+    "Öfkeyle kalkan\nzararla oturur.",
+    "zararla",
+    2.4
+   ],
+   [
+    "Ben bir lafa\nkızıp\nişi bıraktım.",
     "bıraktım.",
     2.4
    ],
@@ -131,17 +136,12 @@
     2.4
    ],
    [
-    "Yerime çoktan\nbiri başlamıştı.",
+    "Yerime\nçoktan biri\nbaşlamıştı.",
     "başlamıştı.",
     2.4
    ],
    [
-    "Bir yıl\nişsiz kaldım.",
-    "işsiz",
-    2.4
-   ],
-   [
-    "Kızınca on say.\nSonra konuş.",
+    "Kızınca\non say.\nSonra konuş.",
     "say.",
     2.4
    ]
@@ -159,7 +159,12 @@
   "asmr": false,
   "reel": [
    [
-    "Maaşımı bir kere\nkahvede saydım.",
+    "Cebindeki parayı\nherkese gösterme.",
+    "gösterme.",
+    2.4
+   ],
+   [
+    "Ben gençken\nmaaşımı\nkahvede saydım.",
     "kahvede",
     2.4
    ],
@@ -174,13 +179,8 @@
     2.4
    ],
    [
-    "Yirmi yıl oldu.",
-    "Yirmi",
-    2.4
-   ],
-   [
     "Para susunca\nçoğalır.",
-    "çoğalır.",
+    "susunca",
     2.4
    ]
   ],
@@ -197,7 +197,12 @@
   "asmr": false,
   "reel": [
    [
-    "Otuz yaşında\niflas ettim.",
+    "Düştüğünde\nkalkan elleri\nsay.",
+    "say.",
+    2.4
+   ],
+   [
+    "Ben otuzumda\niflas ettim.",
     "iflas",
     2.4
    ],
@@ -212,13 +217,8 @@
     2.4
    ],
    [
-    "O ikisi bugün\nsoframa ilk oturur.",
-    "ilk",
-    2.4
-   ],
-   [
-    "Rehberi değil,\no ikisini büyüt.",
-    "büyüt.",
+    "Rehberi değil,\no ikisini\nbüyüt.",
+    "ikisini",
     2.4
    ]
   ],
@@ -235,7 +235,12 @@
   "asmr": false,
   "reel": [
    [
-    "Bir pazarlıkta\nbaştan sona\nsustum.",
+    "En çok konuşan,\nen az bilendir.",
+    "bilendir.",
+    2.4
+   ],
+   [
+    "Ben bir pazarlıkta\nhep sustum.",
     "sustum.",
     2.4
    ],
@@ -246,16 +251,11 @@
    ],
    [
     "Son sözü\nben söyledim.",
-    "ben",
+    "Son",
     2.4
    ],
    [
-    "Fiyatı da\nben koydum.",
-    "koydum.",
-    2.4
-   ],
-   [
-    "Susan dinler.\nDinleyen kazanır.",
+    "Susan adam dinler.\nDinleyen\nkazanır.",
     "kazanır.",
     2.4
    ]
