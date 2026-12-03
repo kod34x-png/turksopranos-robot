@@ -41,7 +41,8 @@ sonuc = {"tarih": bugun, "no": b["no"]}
 try:
     ig = istek("GET", f"{API}/me", {"fields": "user_id"})["user_id"]
     kap = istek("POST", f"{API}/{ig}/media", {"media_type": "REELS", "video_url": taban + ".mp4", "cover_url": taban + "-kapak.jpg",
-                                               "caption": b["aciklama"], "share_to_feed": "true"})
+                                               "caption": b["aciklama"], "share_to_feed": "true",
+                                               "is_ai_generated": "true"})  # K33: AI kişi etiketi
     for _ in range(60):
         st = istek("GET", f"{API}/{kap['id']}", {"fields": "status_code"}).get("status_code")
         if st == "FINISHED":

@@ -573,7 +573,8 @@ def reel_harman():
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-profile:v", "high",
            "-c:a", "pcm_s16le", ham)
     mp4 = os.path.join(OUT, "reel.mp4"); loudnorm_iki_gecis(ham, mp4, video_kopya=True)
-    json.dump({"bicim": "harman", "ses": HARMAN_SES, "asmr": asmr_acik, "sure": TOP,
+    json.dump({"bicim": "harman", "ses": ("ozgur_klon" if gun.get("hazir_ses") else HARMAN_SES),  # K33: klon ses doğru yazılsın
+               "ilk_kare": satirlar[0][0].replace("\n", " "), "asmr": asmr_acik, "sure": TOP,
                "klipler": [k["dosya"] + (" (ayna)" if k.get("ayna") else "") for k in secim]},
               open(os.path.join(OUT, "meta.json"), "w"), ensure_ascii=False, indent=1)
     print("Harman Reel:", TOP, "sn, ASMR:", asmr_acik)

@@ -35,11 +35,37 @@ if hesap:
 else:
     kayit["eksikler"].append(f"hesap: {h}")
 
-medya, h = get("me/media", fields="id,caption,media_type,media_product_type,timestamp,like_count,comments_count,permalink", limit=30)
-for m in (medya or {}).get("data", []):
+# K33: sayfalama (eskiden limit=30 ile en eski Reel'ler ölçülmüyordu) + ilk kare metni eşleştirme
+ALANLAR = "id,caption,media_type,media_product_type,timestamp,like_count,comments_count,permalink"
+medya, h = get("me/media", fields=ALANLAR, limit=50)
+liste = list((medya or {}).get("data", []))
+sonraki = ((medya or {}).get("paging") or {}).get("next")
+while sonraki and len(liste) < 200:
+    try:
+        with urllib.request.urlopen(sonraki, timeout=60) as r:
+            sayfa = json.loads(r.read().decode())
+    except Exception as e:
+        kayit["eksikler"].append(f"medya sayfalama: {type(e).__name__}")
+        break
+    liste += sayfa.get("data", [])
+    sonraki = (sayfa.get("paging") or {}).get("next")
+
+def _yukle_json(y):
+    try:
+        return json.load(open(y, encoding="utf-8"))
+    except Exception:
+        return []
+_takvim = {g.get("no"): g for g in _yukle_json("icerik/takvim.json") if isinstance(g, dict)}
+REEL_NO = {y.get("reel_id"): y.get("no") for y in _yukle_json("durum/yayinlanan.json") if isinstance(y, dict) and y.get("reel_id")}
+
+for m in liste:
     tur = m.get("media_product_type") or m.get("media_type")
     satir = {"id": m["id"], "tur": tur, "zaman": m.get("timestamp"), "link": m.get("permalink"),
+             # DİKKAT: ilk_satir = AÇIKLAMANIN (caption) ilk satırı, videonun ilk karesi DEĞİL (bkz. K31/K32)
              "ilk_satir": (m.get("caption") or "").split("\n")[0][:80],
+             "caption_ilk_satir": (m.get("caption") or "").split("\n")[0][:80],
+             "no": REEL_NO.get(m["id"]),
+             "ilk_kare_metni": ((_takvim.get(REEL_NO.get(m["id"])) or {}).get("reel") or [[""]])[0][0].replace("\n", " ") or None,
              "begeni": m.get("like_count"), "yorum": m.get("comments_count")}
     metrikler = ["views", "reach", "saved", "shares", "total_interactions"]
     if tur == "REELS":
