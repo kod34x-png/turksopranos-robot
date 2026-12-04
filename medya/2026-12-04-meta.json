@@ -1,0 +1,14 @@
+{
+ "bicim": "harman",
+ "ses": "tr-TR-AhmetNeural",
+ "ilk_kare": "Kırk yaşında başlamak ayıp değil.",
+ "asmr": false,
+ "sure": 12.27,
+ "klipler": [
+  "medya/kabadayi/kutuphane/k013.png",
+  "medya/kabadayi/kutuphane/k017.png",
+  "medya/kabadayi/3/sahne1.mp4",
+  "medya/kabadayi/3/kare5.png",
+  "medya/kabadayi/3/kare4.png"
+ ]
+}
