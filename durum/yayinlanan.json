@@ -317,5 +317,13 @@
   "ai_etiket_kontrol": true,
   "zaman": "2026-12-06T19:34:31Z",
   "hikaye_id": "18121736423585434"
+ },
+ {
+  "tarih": "2026-12-07",
+  "no": 40,
+  "ai_etiket": "gonderildi",
+  "reel_id": "18151252348605011",
+  "ai_etiket_kontrol": true,
+  "zaman": "2026-12-07T17:36:15Z"
  }
 ]
