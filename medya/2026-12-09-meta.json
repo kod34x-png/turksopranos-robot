@@ -1,0 +1,14 @@
+{
+ "bicim": "harman",
+ "ses": "tr-TR-AhmetNeural",
+ "ilk_kare": "Düştüğünde kalkan elleri say.",
+ "asmr": false,
+ "sure": 12.55,
+ "klipler": [
+  "medya/kabadayi/kutuphane/k007.png",
+  "medya/kabadayi/kutuphane/k019.mp4",
+  "medya/kabadayi/3/sahne1.mp4",
+  "medya/kabadayi/3/kare3.png",
+  "medya/kabadayi/kutuphane/k011.png"
+ ]
+}
