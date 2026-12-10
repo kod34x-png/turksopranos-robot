@@ -1,0 +1,14 @@
+{
+ "bicim": "harman",
+ "ses": "tr-TR-AhmetNeural",
+ "ilk_kare": "En çok konuşan, en az bilendir.",
+ "asmr": false,
+ "sure": 14.76,
+ "klipler": [
+  "medya/kabadayi/kutuphane/k008.png",
+  "medya/kabadayi/3/sahne4.mp4",
+  "medya/kabadayi/3/sahne1.mp4",
+  "medya/kabadayi/kutuphane/k001.png",
+  "medya/kabadayi/kutuphane/k010.mp4"
+ ]
+}
