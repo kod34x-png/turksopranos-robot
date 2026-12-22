@@ -1,10 +1,10 @@
 name: Ogle Yayin
 
 # K46 (22 Aralık 2026): günde ikinci Reel, öğlen 12:30 (Türkiye). İçerik icerik/ogle.json; akşam robotundan bağımsız.
-# Gecikmeye karşı 12:30-17:00 arası her uyanışta dener, aynı günü iki kez atmaz.
+# Gecikmeye karşı 12:30-18:00 arası her uyanışta dener, aynı günü iki kez atmaz.
 on:
   schedule:
-    - cron: "35 9-13 * * *"
+    - cron: "7,22,37,52 9-14 * * *"
   workflow_dispatch:
 
 permissions:
@@ -32,7 +32,7 @@ jobs:
           anahtar = simdi.strftime("%Y-%m-%d") + "-ogle"
           gun = next((g for g in json.load(open("icerik/ogle.json", encoding="utf-8")) if g["tarih"] == anahtar), None)
           atildi = any(k.get("tarih") == anahtar and k.get("reel_id") for k in json.load(open("durum/yayinlanan.json")))
-          vakit = "12:30" <= simdi.strftime("%H:%M") <= "17:00"
+          vakit = "12:30" <= simdi.strftime("%H:%M") <= "18:00"
           out = open(os.environ["GITHUB_OUTPUT"], "a")
           if os.path.exists("robot/DURAKLAT") or gun is None or atildi or not vakit:
               print("Yapılacak iş yok:", anahtar, "içerik", gun is not None, "atıldı", atildi, "vakit", vakit)
