@@ -16,6 +16,7 @@ HANDLE = "@turksopranos"
 gun = json.load(open(sys.argv[1], encoding="utf-8"))
 OUT = sys.argv[2]
 os.makedirs(OUT, exist_ok=True)
+ROZET = gun.get("rozet") or f"SOKAK DERSİ #{gun['no']}"   # K46: öğle Reel'i numarasız
 
 # ------------------------------------------------------------------ arka plan
 def arka_plan(W, H, seed=7):
@@ -74,7 +75,7 @@ def _highpass(x, fc, SR):
     r = (f / fc) ** 2; return np.fft.irfft(X * r / np.sqrt(1 + r ** 2), len(x))
 
 def muzik_secimi(tarih, no):
-    tohum = int(tarih.replace("-", "")) * 100 + int(no)
+    tohum = int(tarih[:10].replace("-", "")) * 100 + int(no)
     rng = np.random.default_rng(tohum)
     stil = STILLER[int(no) % len(STILLER)]          # ardışık günler hep farklı stil
     if os.environ.get("MUZIK_STIL"):
@@ -232,7 +233,7 @@ def kapak():
     d = ImageDraw.Draw(im)
     d.rectangle((70, ust + 70, W - 70, alt - 70), outline=GOLD + (170,), width=4)
     etiket_f = ImageFont.truetype(SANS, 64)
-    etiket = f"SOKAK DERSİ #{gun['no']}"
+    etiket = ROZET
     d.text(((W - d.textlength(etiket, font=etiket_f)) / 2, ust + 150), etiket, font=etiket_f, fill=GOLD + (255,))
     d.line((W/2 - 120, ust + 250, W/2 + 120, ust + 250), fill=GOLD + (200,), width=3)
     metin, vurgu, _ = gun["reel"][0]
@@ -346,7 +347,7 @@ def reel():
                 Ls.putalpha(Ls.split()[3].point(lambda v: int(v * a)))
                 im = Image.alpha_composite(im, Ls)
         d = ImageDraw.Draw(im)
-        etiket = f"SOKAK DERSİ #{gun['no']}"
+        etiket = ROZET
         d.text(((W - d.textlength(etiket, font=seri)) / 2, 230), etiket, font=seri, fill=GOLD + (200,))
         d.text(((W - d.textlength(HANDLE, font=hf)) / 2, H - 300), HANDLE, font=hf, fill=(200, 190, 170, 150))
         p.stdin.write(im.convert("RGB").tobytes())
@@ -435,12 +436,13 @@ def son_kullanilanlar(tarih, gun_sayisi=7):
     import datetime as _dt
     hepsi, kapanis, yakin = {}, set(), set()
     try:
-        t0 = _dt.date.fromisoformat(tarih)
+        t0 = _dt.date.fromisoformat(tarih[:10])
     except Exception:
         return hepsi, kapanis, yakin
-    for g in range(1, gun_sayisi + 1):
-        m = os.path.join(KOK, "medya", f"{t0 - _dt.timedelta(days=g)}-meta.json")
-        if not os.path.exists(m):
+    for g, ek in [(g, ek) for g in range(gun_sayisi + 1) for ek in ("", "-ogle")]:   # K46: öğle Reel'leri de sayılır
+        ad = f"{t0 - _dt.timedelta(days=g)}{ek}"
+        m = os.path.join(KOK, "medya", f"{ad}-meta.json")
+        if ad == tarih or not os.path.exists(m):
             continue
         try:
             kl = [k.replace(" (ayna)", "") for k in json.load(open(m, encoding="utf-8")).get("klipler", [])]
@@ -495,7 +497,7 @@ def reel_harman():
         hazir = os.path.join(KOK, "medya/ses", gun["tarih"], f"s{i}.wav") if gun.get("hazir_ses") else None
         d = harman_satir_sesi(metin.replace("\n", " ").replace("...", "").strip(), os.path.join(tmp, f"s{i}.mp3"), p, hazir)
         parcalar.append(p); zam.append((t, t + d)); t += d + 0.32
-    govde = zam[-1][1] + 0.45; KART = 2.4; TOP = round(govde + KART, 2)
+    govde = zam[-1][1] + 0.45; KART = 1.4; TOP = round(govde + KART, 2)
     liste = os.path.join(tmp, "liste.txt")
     sessiz = os.path.join(tmp, "bos.wav")
     _komut("ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", "0.32", sessiz)
@@ -519,12 +521,12 @@ def reel_harman():
     yazilar = []
     for i, (metin, vurgu, _) in enumerate(satirlar):
         im = Image.alpha_composite(G, yazi_katmani(W, H, metin, vurgu, boyut_sec(metin, W), SERIF, y_merkez=H * 0.62))
-        d = ImageDraw.Draw(im); e = f"SOKAK DERSİ #{gun['no']}"
+        d = ImageDraw.Draw(im); e = ROZET
         d.text(((W - d.textlength(e, font=seri)) / 2, 230), e, font=seri, fill=GOLD + (220,), stroke_width=3, stroke_fill=(0, 0, 0, 180))
         d.text(((W - d.textlength(HANDLE, font=hf)) / 2, H - 300), HANDLE, font=hf, fill=(220, 210, 190, 170))
         yp = os.path.join(tmp, f"y{i}.png"); im.save(yp); yazilar.append(yp)
     kapanis = Image.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 200)), Image.alpha_composite(
-        yazi_katmani(W, H, f"Yarın\nSokak Dersi #{gun['no'] + 1}", "Yarın", 104, SERIF, y_merkez=H * 0.45),
+        yazi_katmani(W, H, "Her gün\nbir ders.", "ders.", 104, SERIF, y_merkez=H * 0.45),   # K45
         yazi_katmani(W, H, "Takip et, kaçırma.", "Takip", 72, SERIF, y_merkez=H * 0.60)))
     kp = os.path.join(tmp, "son.png"); kapanis.save(kp)
     # 4) müzik + ASMR

@@ -55,7 +55,7 @@ def _yukle_json(y):
         return json.load(open(y, encoding="utf-8"))
     except Exception:
         return []
-_takvim = {g.get("no"): g for g in _yukle_json("icerik/takvim.json") if isinstance(g, dict)}
+_takvim = {g.get("no"): g for g in _yukle_json("icerik/takvim.json") + _yukle_json("icerik/ogle.json") if isinstance(g, dict)}
 REEL_NO = {y.get("reel_id"): y.get("no") for y in _yukle_json("durum/yayinlanan.json") if isinstance(y, dict) and y.get("reel_id")}
 
 for m in liste:
