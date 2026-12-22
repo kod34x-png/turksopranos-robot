@@ -1,0 +1,27 @@
+name: Anahtar Yenile
+# K48 (22 Aralık 2026): Instagram anahtarı 60 günde ölür; haftada iki kez süresi uzatılır. Anahtar hiçbir yere yazılmaz.
+on:
+  schedule:
+    - cron: "17 3 * * 1,4"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: anahtar
+  cancel-in-progress: false
+jobs:
+  yenile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Süreyi uzat
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 robot/anahtar_yenile.py
+      - name: Durumu yaz
+        run: |
+          git config user.name "turksopranos-robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add durum/anahtar.json && git commit -qm "Anahtar durumu" || exit 0
+          git pull -q --rebase && git push -q
