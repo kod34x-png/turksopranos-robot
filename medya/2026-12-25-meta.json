@@ -1,0 +1,14 @@
+{
+ "bicim": "harman",
+ "ses": "tr-TR-AhmetNeural",
+ "ilk_kare": "Babanın ellerine hiç baktın mı?",
+ "asmr": false,
+ "sure": 12.32,
+ "klipler": [
+  "medya/kabadayi/kutuphane/k017.png",
+  "medya/kabadayi/kutuphane/k001.png",
+  "medya/kabadayi/3/sahne1.mp4",
+  "medya/kabadayi/kutuphane/k004.mp4",
+  "medya/kabadayi/kutuphane/k020.png"
+ ]
+}
