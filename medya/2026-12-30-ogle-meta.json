@@ -1,0 +1,14 @@
+{
+ "bicim": "harman",
+ "ses": "tr-TR-AhmetNeural",
+ "ilk_kare": "Babanla çay iç.",
+ "asmr": false,
+ "sure": 11.4,
+ "klipler": [
+  "medya/kabadayi/kutuphane/k003.png",
+  "medya/kabadayi/kutuphane/k015.png",
+  "medya/kabadayi/3/sahne1.mp4",
+  "medya/kabadayi/3/kare3.png",
+  "medya/kabadayi/kutuphane/k016.mp4"
+ ]
+}
