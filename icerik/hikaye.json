@@ -1,0 +1,43 @@
+[
+ {"no": 1, "ad": "Mahalle Kimden Sorulur", "durum": "uret",
+  "kisiler": {
+   "R": "a broad-shouldered Turkish man in his sixties with a thick black moustache, no beard, black flat cap and long black wool overcoat",
+   "G": "a muscular 25-year-old Turkish man with slicked-back black hair, short stubble, shiny burgundy leather jacket and a thin silver chain",
+   "T": "a small 75-year-old Turkish grandmother with a flowered headscarf and a knitted green cardigan"},
+  "sahneler": [
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the right, {G} has just burst in through the door, chest puffed out, arms spread wide, aggressive face. On the left, {R} sits calmly at a wooden table with a small tulip glass of tea, looking at him."},
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} sits at a wooden table and sips tea calmly. On the right, {G} stands in front of the table looking confused, eyebrows raised."},
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} sits at a wooden table and points one finger toward the window. On the right, {G} stands with his mouth slightly open, puzzled."},
+   {"gorsel": "Narrow stairwell of an old Istanbul apartment building. On the left lower steps, {G} struggles and sweats while carrying a heavy blue kitchen gas cylinder on his shoulder. On the right at the top of the stairs, {T} looks down at him kindly."},
+   {"gorsel": "Narrow Istanbul neighbourhood street, daylight. {G} stands in the middle, exhausted, holding two full black garbage bags in each hand, hair messy. Behind him on the right {T} leans out of a ground floor window and waves."},
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, evening warm lamp light. On the right, {G} has collapsed on a wooden chair, dirty, exhausted, hair messy, head hanging. On the left, {R} sits at the same table looking at him with a faint smile."},
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, evening warm lamp light. On the left, {R} puts a tulip glass of tea on the table in front of the young man. On the right, {G} sits and stares at him in horror, wide eyes."}],
+  "aciklama": "“Bu mahalle artık benden sorulacak!” dedi. Akşama kadar soruldu. 😅\n\nSizin mahallenin derdi kimden sorulur?\n\nMahalle Fotoromanı #1\n\n#türksopranos #fotoroman #mahalle #kabadayı #komikhikayeler"},
+ {"no": 2, "ad": "Veresiye Defteri", "durum": "uret",
+  "kisiler": {
+   "R": "a broad-shouldered Turkish man in his sixties with a thick black moustache, no beard, black flat cap and long black wool overcoat",
+   "B": "a thin 20-year-old Turkish man with short brown hair, clean-shaven, wearing a worn grey hoodie",
+   "H": "a kind 50-year-old Turkish grocer with a grey moustache, white apron over a brown sweater"},
+  "sahneler": [
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the right, {B} stands at the table with his head down, holding out an old envelope with both hands. On the left, {R} sits at the table looking up at him."},
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. Close two-shot. On the right, {B} with wet sad eyes. On the left, {R} has lowered his eyes, grieving."},
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the right, {B} puts an old worn black notebook on the wooden table. On the left, {R} looks at the notebook, surprised."},
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} holds the old worn notebook open and raises his eyes to the young man. On the right, {B} looks at him confused."},
+   {"gorsel": "Old small Istanbul grocery store in the 1990s, rainy night outside, warm bulb light, slightly faded colors. On the right behind the counter, {H} hands over a full paper bag of bread and food. On the left, a poor 40-year-old man with thick black moustache in a wet worn coat takes it, ashamed."},
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} puts a thick envelope on the table with a trembling hand, his eyes wet. On the right, {B} sits across from him, astonished."},
+   {"gorsel": "Close-up from above of an old open notebook with completely blank yellowed pages lying on a dark wooden table, an old man's wrinkled hand resting on the lower edge, a small tulip glass of tea next to it, warm light."}],
+  "aciklama": "Babasının borcunu ödemeye geldi. Meğer defter başka şey söylüyormuş.\n\nSizin mahallede böyle bir bakkal var mıydı? Adı neydi?\n\nMahalle Fotoromanı #2\n\n#türksopranos #fotoroman #bakkal #veresiye #mahalle"},
+ {"no": 3, "ad": "Yoklama", "durum": "uret",
+  "kisiler": {
+   "R": "a broad-shouldered Turkish man in his sixties with a thick black moustache, no beard, black flat cap and long black wool overcoat",
+   "E": "a 45-year-old wealthy Turkish man with a neat short beard, navy blue suit jacket and white shirt",
+   "O": "a dignified 75-year-old Turkish woman with short white hair, round glasses and a beige cardigan"},
+  "sahneler": [
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the right, {E} sits at the table, angry, slapping a paper on the table. On the left, {R} sits across, listening with a tea glass in his hand."},
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} leans forward and asks something seriously. On the right, {E} shrugs carelessly, looking at his phone."},
+   {"gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. Close two-shot. On the left, {R} looks straight at the man. On the right, {E} is frozen, face pale, phone lowered."},
+   {"gorsel": "Old Turkish primary school classroom in the 1980s, morning light, slightly faded colors. On the right, a young female teacher about 30 with dark hair, round glasses and a beige cardigan bends down and puts a simit sesame bread ring on the desk. On the left, a small poor 7-year-old boy in a black school smock with a white collar looks up at her."},
+   {"gorsel": "Hallway of a modest old Istanbul apartment. On the left, {O} has opened her front door and looks worried and ashamed. On the right, {E} stands outside the door holding two full grocery bags."},
+   {"gorsel": "Hallway of a modest old Istanbul apartment. On the left, {O} at her door holds her hand over her mouth, moved to tears. On the right, {E} stands straight like a schoolboy, smiling with wet eyes, grocery bags on the floor."}],
+  "aciklama": "Kiracısını çıkarmaya kararlıydı. Ta ki adını söyleyene kadar.\n\nSana okumayı öğreten öğretmenin adı neydi? Yaz, belki okur.\n\nMahalle Fotoromanı #3\n\n#türksopranos #fotoroman #öğretmen #vefa #mahalle"}
+]
