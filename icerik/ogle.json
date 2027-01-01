@@ -661,5 +661,43 @@
   "kart": "",
   "kart_vurgu": "",
   "kart_aciklama": ""
+ },
+ {
+  "tarih": "2027-01-09-ogle",
+  "no": 55,
+  "bicim": "harman",
+  "ses": true,
+  "asmr": false,
+  "reel": [
+   [
+    "İlk düşüşte\nbırakma.",
+    "bırakma.",
+    2.4
+   ],
+   [
+    "İlk dükkânım\nüç ayda kapandı.",
+    "kapandı.",
+    2.4
+   ],
+   [
+    "İkincisi\nbir yıl dayandı.",
+    "İkincisi",
+    2.4
+   ],
+   [
+    "Üçüncüsü\nevimi geçindirdi.",
+    "Üçüncüsü",
+    2.4
+   ],
+   [
+    "Düşen değil,\nkalkmayan kaybeder.",
+    "kalkmayan",
+    2.4
+   ]
+  ],
+  "reel_aciklama": "İlk dükkânım üç ayda kapandı. Üçüncüsü evimi geçindirdi. 🎩\n\nSokak Dersi #55\nHer akşam 20:30.\n\n#yenidenbaşla #sokakdersi #hayatdersleri #motivasyon #türksopranos",
+  "kart": "",
+  "kart_vurgu": "",
+  "kart_aciklama": ""
  }
 ]
