@@ -523,5 +523,13 @@
   "reel_id": "17874491331660002",
   "ai_etiket_kontrol": true,
   "zaman": "2027-01-01T09:35:01Z"
+ },
+ {
+  "tarih": "2027-01-01",
+  "no": 54,
+  "ai_etiket": "gonderildi",
+  "reel_id": "17891314578505842",
+  "ai_etiket_kontrol": true,
+  "zaman": "2027-01-01T17:35:35Z"
  }
 ]
