@@ -145,32 +145,71 @@
   "kisiler": {
    "R": "a broad-shouldered Turkish man in his sixties with a thick black moustache, no beard, black flat cap and long black wool overcoat",
    "B": "a thin 20-year-old Turkish man with short brown hair, clean-shaven, wearing a worn grey hoodie",
-   "H": "a kind 50-year-old Turkish grocer with a grey moustache, white apron over a brown sweater"
+   "H": "a kind round-faced 35-year-old Turkish grocer, clean-shaven, balding, white apron over a brown sweater"
   },
   "sahneler": [
    {
-    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the right, {B} stands at the table with his head down, holding out an old envelope with both hands. On the left, {R} sits at the table looking up at him."
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the right, {B} stands at the table with his head down, holding out an old envelope with both hands. On the left, {R} sits at the table looking up at him.",
+    "balon": [
+     {
+      "m": "BABAMIN SİZE BORCU VARMIŞ. ÖDEMEYE GELDİM.",
+      "x": 0.29,
+      "y": 0.075,
+      "k": [
+       0.535,
+       0.292
+      ],
+      "g": 13,
+      "b": 46
+     }
+    ],
+    "replik": [
+     "B: BABAMIN SİZE BORCU VARMIŞ. ÖDEMEYE GELDİM."
+    ]
    },
    {
-    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. Close two-shot. On the right, {B} with wet sad eyes. On the left, {R} has lowered his eyes, grieving."
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. Close two-shot. On the right, {B} with wet sad eyes. On the left, {R} has lowered his eyes, grieving.",
+    "replik": [
+     "R: BAKKAL HASAN'IN OĞLUSUN SEN. BAŞIN SAĞ OLSUN.",
+     "B: HESABINI KAPATMAK İSTEDİM."
+    ]
    },
    {
-    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the right, {B} puts an old worn black notebook on the wooden table. On the left, {R} looks at the notebook, surprised."
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the right, {B} puts an old worn black notebook on the wooden table. On the left, {R} looks at the notebook, surprised.",
+    "replik": [
+     "B: DEFTERİNDE SİZİN ADINIZ YAZIYOR."
+    ]
    },
    {
-    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} holds the old worn notebook open and raises his eyes to the young man. On the right, {B} looks at him confused."
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} holds the old worn notebook open and raises his eyes to the young man. On the right, {B} looks at him confused.",
+    "replik": [
+     "R: OĞLUM, BU VERESİYE DEFTERİ. BORÇLU OLAN BENİM."
+    ]
    },
    {
-    "gorsel": "Old small Istanbul grocery store in the 1990s, rainy night outside, warm bulb light, slightly faded colors. On the right behind the counter, {H} hands over a full paper bag of bread and food. On the left, a poor 40-year-old man with thick black moustache in a wet worn coat takes it, ashamed."
+    "gorsel": "Old small Istanbul grocery store in the 1990s, rainy night outside, warm bulb light, slightly faded colors. On the right behind the counter, {H} hands over a full paper bag of bread and food. On the left, a poor 35-year-old man with thick black moustache in a wet worn coat takes it, ashamed.",
+    "replik": [
+     "not: OTUZ YIL ÖNCE",
+     "H: AL GÖTÜR RIZA. ÇOCUKLAR BEKLEMESİN."
+    ]
    },
    {
-    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} puts a thick envelope on the table with a trembling hand, his eyes wet. On the right, {B} sits across from him, astonished."
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} puts a thick envelope on the table with a trembling hand, his eyes wet. On the right, {B} sits across from him, astonished.",
+    "replik": [
+     "R: OTUZ YIL GECİKTİM. AL BUNU.",
+     "B: ALTINA NOT DÜŞMÜŞ, RIZA AMCA."
+    ]
    },
    {
-    "gorsel": "Close-up from above of an old open notebook with completely blank yellowed pages lying on a dark wooden table, an old man's wrinkled hand resting on the lower edge, a small tulip glass of tea next to it, warm light."
+    "gorsel": "Close-up from above of an old open notebook with completely blank yellowed pages lying on a dark wooden table, an old man's wrinkled hand resting on the lower edge, a small tulip glass of tea next to it, warm light.",
+    "replik": [
+     "not (defterdeki yazı): RIZA. SIKINTIDAYDI, İSTENMEYECEK."
+    ]
    }
   ],
-  "aciklama": "Babasının borcunu ödemeye geldi. Meğer defter başka şey söylüyormuş.\n\nSizin mahallede böyle bir bakkal var mıydı? Adı neydi?\n\nMahalle Fotoromanı #2\n\n#türksopranos #fotoroman #bakkal #veresiye #mahalle"
+  "aciklama": "Babasının borcunu ödemeye geldi. Meğer defter başka şey söylüyormuş.\n\nSizin mahallede böyle bir bakkal var mıydı? Adı neydi?\n\nMahalle Fotoromanı #2\n\n#türksopranos #fotoroman #bakkal #veresiye #mahalle",
+  "soru": "SİZİN BAKKALIN ADI NEYDİ?",
+  "muzik": "orkestral"
  },
  {
   "no": 3,
@@ -183,24 +222,227 @@
   },
   "sahneler": [
    {
-    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the right, {E} sits at the table, angry, slapping a paper on the table. On the left, {R} sits across, listening with a tea glass in his hand."
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the right, {E} sits at the table, angry, slapping a paper on the table. On the left, {R} sits across, listening with a tea glass in his hand.",
+    "replik": [
+     "E: KİRACIM ÇIKMIYOR. BİR DE SEN KONUŞ, RIZA BABA."
+    ]
    },
    {
-    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} leans forward and asks something seriously. On the right, {E} shrugs carelessly, looking at his phone."
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. On the left, {R} leans forward and asks something seriously. On the right, {E} shrugs carelessly, looking at his phone.",
+    "replik": [
+     "R: KİMMİŞ BU KİRACI?",
+     "E: YAŞLI BİR KADIN İŞTE."
+    ]
    },
    {
-    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. Close two-shot. On the left, {R} looks straight at the man. On the right, {E} is frozen, face pale, phone lowered."
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, daylight. Close two-shot. On the left, {R} looks straight at the man. On the right, {E} is frozen, face pale, phone lowered.",
+    "replik": [
+     "R: NERMİN ÖĞRETMEN Mİ?",
+     "E: ...HANGİ NERMİN ÖĞRETMEN?"
+    ]
    },
    {
-    "gorsel": "Old Turkish primary school classroom in the 1980s, morning light, slightly faded colors. On the right, a young female teacher about 30 with dark hair, round glasses and a beige cardigan bends down and puts a simit sesame bread ring on the desk. On the left, a small poor 7-year-old boy in a black school smock with a white collar looks up at her."
+    "gorsel": "Old Turkish primary school classroom in the 1980s, morning light, slightly faded colors. On the right, a young female teacher about 30 with dark hair, round glasses and a beige cardigan bends down and puts a simit sesame bread ring on the desk. On the left, a small poor 7-year-old boy in a black school smock with a white collar looks up at her.",
+    "replik": [
+     "not: OTUZ SEKİZ YIL ÖNCE",
+     "O: AÇ KARNINA OKUNMAZ. ÖNCE BUNU YE."
+    ]
    },
    {
-    "gorsel": "Hallway of a modest old Istanbul apartment. On the left, {O} has opened her front door and looks worried and ashamed. On the right, {E} stands outside the door holding two full grocery bags."
+    "gorsel": "Hallway of a modest old Istanbul apartment. On the left, {O} has opened her front door and looks worried and ashamed. On the right, {E} stands outside the door holding two full grocery bags.",
+    "replik": [
+     "O: HAFTAYA ÇIKARIM EVLADIM, SÖZ."
+    ]
    },
    {
-    "gorsel": "Hallway of a modest old Istanbul apartment. On the left, {O} at her door holds her hand over her mouth, moved to tears. On the right, {E} stands straight like a schoolboy, smiling with wet eyes, grocery bags on the floor."
+    "gorsel": "Hallway of a modest old Istanbul apartment. On the left, {O} at her door holds her hand over her mouth, moved to tears. On the right, {E} stands straight like a schoolboy, smiling with wet eyes, grocery bags on the floor.",
+    "replik": [
+     "E: İKİ YÜZ ON DÖRT, MURAT. BURADAYIM ÖĞRETMENİM."
+    ]
    }
   ],
-  "aciklama": "Kiracısını çıkarmaya kararlıydı. Ta ki adını söyleyene kadar.\n\nSana okumayı öğreten öğretmenin adı neydi? Yaz, belki okur.\n\nMahalle Fotoromanı #3\n\n#türksopranos #fotoroman #öğretmen #vefa #mahalle"
+  "aciklama": "Kiracısını çıkarmaya kararlıydı. Ta ki adını söyleyene kadar.\n\nSana okumayı öğreten öğretmenin adı neydi? Yaz, belki okur.\n\nMahalle Fotoromanı #3\n\n#türksopranos #fotoroman #öğretmen #vefa #mahalle",
+  "soru": "SANA OKUMAYI KİM ÖĞRETTİ?",
+  "muzik": "orkestral"
+ },
+ {
+  "no": 4,
+  "ad": "Tuzlu Kahve",
+  "durum": "uret",
+  "kisiler": {
+   "R": "a broad-shouldered Turkish man in his sixties with a thick black moustache, no beard, black flat cap and long black wool overcoat",
+   "G": "a muscular 25-year-old Turkish man with slicked-back black hair, short stubble, shiny burgundy leather jacket and a thin silver chain",
+   "F": "a stern 55-year-old Turkish man with grey hair, glasses, clean-shaven, brown cardigan over a white shirt",
+   "N": "a 24-year-old Turkish woman with long dark hair and a light blue dress",
+   "H": "an elegant 60-year-old Turkish woman with short grey hair and a plum purple dress"
+  },
+  "sahneler": [
+   {
+    "gorsel": "Modest Turkish family living room, evening, warm lamp light, lace curtains. On the left, {R} sits on a sofa holding a small white coffee cup, his face frozen in disgust, lips pressed together. On the right, {G} sits next to him and looks at him in panic.",
+    "replik": [
+     "R: EVLADIM... BU KAHVE TUZLU."
+    ]
+   },
+   {
+    "gorsel": "Modest Turkish family living room, evening, warm lamp light, lace curtains. On the right, {F} sits in an armchair, leaning forward with a suspicious look. On the left, {R} sits on the sofa with a small white coffee cup in his hand, forcing a polite smile, sweat on his forehead.",
+    "replik": [
+     "F: BEĞENMEDİNİZ Mİ RIZA BEY?",
+     "R: NE DEMEK. ELİNİZE SAĞLIK."
+    ]
+   },
+   {
+    "gorsel": "Modest Turkish family living room, evening, warm lamp light, lace curtains. On the right, {G} happily sips from a small white coffee cup, relaxed. On the left, {R} sits next to him and glares at him sideways.",
+    "replik": [
+     "G: BENİMKİ ŞEKERLİ GELDİ.",
+     "R: SUS. GÜLÜMSE."
+    ]
+   },
+   {
+    "gorsel": "Modest Turkish family living room, evening, warm lamp light, lace curtains. Three people. On the right, {F} stands and warmly shakes hands with {G}, who beams with joy in the middle. On the left, {R} sits on the sofa holding an empty small white coffee cup, pale and stiff.",
+    "replik": [
+     "F: BUNU İÇENİN SÖZÜNE GÜVENİRİM. VERDİM KIZI!"
+    ]
+   },
+   {
+    "gorsel": "Modest Turkish family living room, evening, warm lamp light, lace curtains. On the right, {N} stands holding an empty round tray, puzzled, eyebrows raised. On the left, {R} sits on the sofa and looks up at her, surprised.",
+    "replik": [
+     "N: BEN HİÇBİRİNE TUZ KOYMADIM Kİ."
+    ]
+   },
+   {
+    "gorsel": "Modest Turkish family living room, evening, warm lamp light, lace curtains. On the right, {H} stands in the doorway with her arms crossed, looking down with one raised eyebrow. On the left, {R} sits on the sofa staring at her, shocked, eyes wide.",
+    "replik": [
+     "H: BEN KOYDUM. KIRK YIL ÖNCE SEN DE BENİ İSTEMEYE GELECEKTİN RIZA."
+    ]
+   },
+   {
+    "gorsel": "Modest Turkish family living room, evening, warm lamp light, lace curtains. On the left, {R} sits on the sofa and shyly holds out an empty small white coffee cup. On the right, {H} stands before him holding a copper coffee pot, trying not to smile.",
+    "replik": [
+     "R: BİR FİNCAN DAHA ALAYIM."
+    ]
+   }
+  ],
+  "aciklama": "Kız istemeye gitti. Kahvenin hesabı kırk yıllık çıktı. ☕\n\nSizde damada ne içirdiler?\n\nMahalle Fotoromanı #4\n\n#türksopranos #fotoroman #mahalle #kızisteme #tuzlukahve",
+  "soru": "DAMADA NE İÇİRDİNİZ?",
+  "muzik": "boombap"
+ },
+ {
+  "no": 5,
+  "ad": "Üst Kat",
+  "durum": "uret",
+  "kisiler": {
+   "R": "a broad-shouldered Turkish man in his sixties with a thick black moustache, no beard, black flat cap and long black wool overcoat",
+   "K": "a bald 50-year-old Turkish man with a thick grey moustache, blue striped pyjamas and a brown knitted vest",
+   "T": "a small 75-year-old Turkish grandmother with a flowered headscarf and a knitted green cardigan"
+  },
+  "sahneler": [
+   {
+    "gorsel": "Stairwell landing of an old Istanbul apartment building, warm light. On the right, {K} holds a wooden broom upright and points up at the ceiling, furious, shouting. On the left, {R} listens to him calmly.",
+    "replik": [
+     "K: ON İKİ YILDIR TEPEMDE TEPİNİYOR!"
+    ]
+   },
+   {
+    "gorsel": "Stairwell landing of an old Istanbul apartment building, warm light. On the right, {T} stands in her open doorway with her hands on her hips, angry. On the left, {R} stands in front of her.",
+    "replik": [
+     "T: ASIL O, GECE ÜÇTE SÜPÜRGEYLE VURUYOR!"
+    ]
+   },
+   {
+    "gorsel": "Stairwell landing of an old Istanbul apartment building, warm light. Three people. In the middle, {R} with both hands raised to calm them. On the left, {K} looks away guiltily. On the right, {T} looks away guiltily.",
+    "replik": [
+     "R: BU GECE KİMSE VURMAYACAK. SÖZ MÜ?"
+    ]
+   },
+   {
+    "gorsel": "Small dark bedroom at night, blue moonlight and a dim bedside lamp. {K} lies awake alone in bed under a blanket, eyes wide open, staring up at the ceiling, worried.",
+    "replik": [
+     "not: O GECE, SAAT ÜÇ",
+     "K: NİYE SES ÇIKMIYOR BUNDAN?"
+    ]
+   },
+   {
+    "gorsel": "Small old-fashioned bedroom at night, dim bedside lamp. {T} sits alone on the edge of her bed, wide awake, looking down at the wooden floor, worried.",
+    "replik": [
+     "T: ADAMA BİR ŞEY Mİ OLDU?"
+    ]
+   },
+   {
+    "gorsel": "Small bedroom at night, dim bedside lamp. {K} stands alone on his bed and gently touches the ceiling with the end of a wooden broom handle, smiling with relief, looking up.",
+    "replik": [
+     "K: TIK TIK.",
+     "(tavandan): TAK TAK.",
+     "K: OH. YAŞIYOR."
+    ]
+   },
+   {
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, morning light. Three people at a wooden table with tulip tea glasses. In the middle, {R} looks tired. On the left, {K} smiles slyly. On the right, {T} points at the man on the left, pretending to be angry.",
+    "replik": [
+     "R: BARIŞTINIZ MI?",
+     "T: NE BARIŞMASI? YİNE VURDU!"
+    ]
+   }
+  ],
+  "aciklama": "On iki yıldır kavgalılar. Bir gece susunca ikisi de uyuyamadı. 🧹\n\nSizin üst komşu en çok ne yapıyor?\n\nMahalle Fotoromanı #5\n\n#türksopranos #fotoroman #mahalle #komşu #apartman",
+  "soru": "ÜST KOMŞUN EN ÇOK NE YAPIYOR?",
+  "muzik": "boombap"
+ },
+ {
+  "no": 6,
+  "ad": "Yanlış Numara",
+  "durum": "uret",
+  "kisiler": {
+   "R": "a broad-shouldered Turkish man in his sixties with a thick black moustache, no beard, black flat cap and long black wool overcoat",
+   "G": "a muscular 25-year-old Turkish man with slicked-back black hair, short stubble, shiny burgundy leather jacket and a thin silver chain",
+   "M": "a frail 70-year-old Turkish woman with a plain white headscarf and a dark blue knitted vest"
+  },
+  "sahneler": [
+   {
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, evening warm lamp light. On the right, {G} sits at a table holding a mobile phone to his ear, caught off guard, nervous. On the left, {R} sits across from him and stares at him suspiciously.",
+    "replik": [
+     "G: TAMAM ANNE. YARIN YİNE ARA.",
+     "R: SENİN ANNEN YOK Kİ."
+    ]
+   },
+   {
+    "gorsel": "Interior of a small traditional Istanbul coffeehouse, evening warm lamp light. On the right, {G} sits with his head down, holding a mobile phone in both hands on the table, ashamed. On the left, {R} listens to him seriously.",
+    "replik": [
+     "G: YANLIŞ NUMARA. BENİ ALMANYA'DAKİ OĞLU SANIYOR."
+    ]
+   },
+   {
+    "gorsel": "Modest old Turkish living room, evening lamp light. {M} sits alone in an armchair holding the receiver of an old corded telephone to her ear, smiling tenderly.",
+    "replik": [
+     "M: YEDİN Mİ OĞLUM? ORALAR SOĞUKTUR."
+    ]
+   },
+   {
+    "gorsel": "Narrow Istanbul street on a winter night, warm street lamp. {G} stands alone against a wall in the cold, holding a mobile phone to his ear, smiling with wet eyes.",
+    "replik": [
+     "G: YEDİM ANNE. SIRTIM DA KALIN."
+    ]
+   },
+   {
+    "gorsel": "Doorway of a modest old Istanbul apartment, evening. Three people. On the left, {M} has opened her door. On the right, {G} stands outside with his head bowed. Behind him, {R} has a hand on his shoulder.",
+    "replik": [
+     "G: BEN SENİN OĞLUN DEĞİLİM."
+    ]
+   },
+   {
+    "gorsel": "Doorway of a modest old Istanbul apartment, warm light. On the left, {M} gently touches the cheek of the young man, smiling sadly. On the right, {G} has tears in his eyes, astonished.",
+    "replik": [
+     "M: BİLİYORUM. BENİM OĞLUM O TELEFONU HİÇ AÇMADI."
+    ]
+   },
+   {
+    "gorsel": "Modest old Turkish living room, warm lamp light, a small dinner table with soup bowls and bread. On the left, {M} puts a bowl of soup on the table. On the right, {G} sits at the table, smiling with wet eyes.",
+    "replik": [
+     "M: GEÇ OTUR. YEDİN Mİ?"
+    ]
+   }
+  ],
+  "aciklama": "Her akşam yanlış numarayı arıyordu. Yanlış olduğunu biliyordu.\n\nAnnen telefonda ilk ne sorar?\n\nMahalle Fotoromanı #6\n\n#türksopranos #fotoroman #mahalle #gurbet #anne",
+  "soru": "ANNEN TELEFONDA İLK NE SORAR?",
+  "muzik": "orkestral"
  }
 ]

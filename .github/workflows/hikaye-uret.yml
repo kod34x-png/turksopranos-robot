@@ -2,7 +2,7 @@ name: Hikaye Uretim
 # K55: Mahalle Fotoromanı kareleri. Her gün ve tetik dosyası değişince çalışır; üretilecek kare yoksa hemen çıkar.
 on:
   schedule:
-    - cron: "20 3,15 * * *"
+    - cron: "20 3,15,21 * * *"
   workflow_dispatch:
   push:
     branches: [main]
